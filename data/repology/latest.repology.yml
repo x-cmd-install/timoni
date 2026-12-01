@@ -1,3 +1,36 @@
+- repo: nix_stable_24_11
+  srcname: timoni
+  visiblename: timoni
+  version: 0.22.1
+  origversion: null
+  status: outdated
+  summary: Package manager for Kubernetes, powered by CUE and inspired by Helm
+  maintainers:
+    - votava@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: timoni
+  visiblename: timoni
+  version: 0.24.0
+  origversion: null
+  status: outdated
+  summary: Package manager for Kubernetes, powered by CUE and inspired by Helm
+  maintainers:
+    - votava@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: timoni
+  visiblename: timoni
+  version: 0.25.2
+  origversion: null
+  status: outdated
+  summary: Package manager for Kubernetes, powered by CUE and inspired by Helm
+  maintainers:
+    - votava@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: alpine_edge
   subrepo: testing
   srcname: timoni
@@ -142,39 +175,6 @@
     - votava@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_stable_24_11
-  srcname: timoni
-  visiblename: timoni
-  version: 0.22.1
-  origversion: null
-  status: outdated
-  summary: Package manager for Kubernetes, powered by CUE and inspired by Helm
-  maintainers:
-    - votava@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: timoni
-  visiblename: timoni
-  version: 0.24.0
-  origversion: null
-  status: outdated
-  summary: Package manager for Kubernetes, powered by CUE and inspired by Helm
-  maintainers:
-    - votava@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: timoni
-  visiblename: timoni
-  version: 0.25.2
-  origversion: null
-  status: outdated
-  summary: Package manager for Kubernetes, powered by CUE and inspired by Helm
-  maintainers:
-    - votava@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: timoni
   visiblename: timoni
@@ -208,9 +208,9 @@
     - timoni-fish-completion
     - timoni-zsh-completion
   visiblename: timoni
-  version: 0.37.0
-  origversion: 0.37.0-1.1
-  status: outdated
+  version: 0.38.0
+  origversion: 0.38.0-1.1
+  status: newest
   summary: Package manager for Kubernetes, powered by CUE and inspired by Helm
   licenses:
     - Apache-2.0
