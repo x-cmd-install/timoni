@@ -14,13 +14,13 @@ x install timoni
 
 ## Code insight
 
-Total: **36,043** lines of code across **222** files in the top 5 languages.
+Total: **36,051** lines of code across **222** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 29,144 | 5,413 | 5,017 | 212 |
 | Yaml | 6,073 | 17 | 12 | 5 |
-| Json | 266 | 0 | 0 | 2 |
+| Json | 274 | 0 | 0 | 2 |
 | Css | 192 | 11 | 46 | 1 |
 | Makefile | 138 | 10 | 39 | 2 |
 
@@ -33,27 +33,27 @@ Total: **36,043** lines of code across **222** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.38.0` (2026-11-25)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-02
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 2,029 · **Forks**: 93 · **Open issues**: 146 · **Contributors**: 37
+- **Stars**: 2,030 · **Forks**: 93 · **Open issues**: 146 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 59 · **Merged PRs**: 426 · **Open PRs**: 3 · **Closed issues**: 115 · **Open issues**: 31 · **Commits**: 1200
+- **Releases**: 59 · **Merged PRs**: 428 · **Open PRs**: 3 · **Closed issues**: 115 · **Open issues**: 31 · **Commits**: 1204
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 4 | 1 | 1 | 0 | 6 |
-| last60d | 2026-10-02 | 3 | 8 | 1 | 2 | 0 | 15 |
-| 90d | 2026-09-02 | 4 | 15 | 2 | 4 | 0 | 25 |
-| last180d | 2026-06-04 | 13 | 107 | 3 | 7 | 3 | 189 |
-| 360d | 2025-12-06 | 14 | 110 | 3 | 9 | 3 | 193 |
-| last720d | 2024-12-11 | 19 | 138 | 3 | 23 | 7 | 364 |
+| 30d | 2026-11-02 | 1 | 6 | 1 | 1 | 0 | 8 |
+| last60d | 2026-10-03 | 3 | 10 | 1 | 2 | 0 | 17 |
+| 90d | 2026-09-03 | 4 | 17 | 2 | 4 | 0 | 27 |
+| last180d | 2026-06-05 | 13 | 109 | 3 | 7 | 3 | 191 |
+| 360d | 2025-12-07 | 14 | 112 | 3 | 9 | 3 | 195 |
+| last720d | 2024-12-12 | 19 | 140 | 3 | 22 | 7 | 368 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for timoni lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T12:54:25Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T19:04:45Z._
