@@ -38,7 +38,7 @@ x install timoni
 
 ## 流行度
 
-- **Star**: 2,030 · **Fork**: 93 · **开放 issue**: 146 · **贡献者**: 37
+- **Star**: 2,033 · **Fork**: 93 · **开放 issue**: 146 · **贡献者**: 37
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install timoni
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 6 | 1 | 1 | 0 | 8 |
-| last60d | 2026-10-03 | 3 | 10 | 1 | 2 | 0 | 17 |
-| 90d | 2026-09-03 | 4 | 17 | 2 | 4 | 0 | 27 |
-| last180d | 2026-06-05 | 13 | 109 | 3 | 7 | 3 | 191 |
-| 360d | 2025-12-07 | 14 | 112 | 3 | 9 | 3 | 195 |
-| last720d | 2024-12-12 | 19 | 140 | 3 | 22 | 7 | 368 |
+| 30d | 2026-11-03 | 1 | 6 | 1 | 1 | 0 | 8 |
+| last60d | 2026-10-04 | 3 | 10 | 1 | 2 | 0 | 17 |
+| 90d | 2026-09-04 | 4 | 17 | 2 | 4 | 0 | 27 |
+| last180d | 2026-06-06 | 13 | 109 | 3 | 7 | 3 | 191 |
+| 360d | 2025-12-08 | 14 | 112 | 3 | 9 | 3 | 195 |
+| last720d | 2024-12-13 | 19 | 140 | 3 | 21 | 7 | 368 |
 
 ## Release 资产
 
@@ -73,11 +73,11 @@ x install timoni
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/timoni) 上共有 **19** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**13** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/timoni) 上共有 **20** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**14** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
-| Homebrew | `0.38.0` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
 | Nix unstable | `0.37.0` | ⚠️ outdated |
 | Alpine edge | `0.23.0` | ⚠️ outdated |
 | openSUSE Tumbleweed | `0.38.0` | ✅ latest |
@@ -91,4 +91,4 @@ timoni 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T19:04:45Z._
+_数据快照: `data/card/261203.yml` · 2026-12-03T22:45:05Z._

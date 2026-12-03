@@ -38,7 +38,7 @@ Total: **36,051** lines of code across **222** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,030 · **Forks**: 93 · **Open issues**: 146 · **Contributors**: 37
+- **Stars**: 2,033 · **Forks**: 93 · **Open issues**: 146 · **Contributors**: 37
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **36,051** lines of code across **222** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 6 | 1 | 1 | 0 | 8 |
-| last60d | 2026-10-03 | 3 | 10 | 1 | 2 | 0 | 17 |
-| 90d | 2026-09-03 | 4 | 17 | 2 | 4 | 0 | 27 |
-| last180d | 2026-06-05 | 13 | 109 | 3 | 7 | 3 | 191 |
-| 360d | 2025-12-07 | 14 | 112 | 3 | 9 | 3 | 195 |
-| last720d | 2024-12-12 | 19 | 140 | 3 | 22 | 7 | 368 |
+| 30d | 2026-11-03 | 1 | 6 | 1 | 1 | 0 | 8 |
+| last60d | 2026-10-04 | 3 | 10 | 1 | 2 | 0 | 17 |
+| 90d | 2026-09-04 | 4 | 17 | 2 | 4 | 0 | 27 |
+| last180d | 2026-06-06 | 13 | 109 | 3 | 7 | 3 | 191 |
+| 360d | 2025-12-08 | 14 | 112 | 3 | 9 | 3 | 195 |
+| last720d | 2024-12-13 | 19 | 140 | 3 | 21 | 7 | 368 |
 
 ## Release assets
 
@@ -73,11 +73,11 @@ Total: **36,051** lines of code across **222** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **19** distros on [repology.org](https://repology.org/project/timoni). **5** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+Reported by **20** distros on [repology.org](https://repology.org/project/timoni). **5** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Homebrew | `0.38.0` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
 | Nix unstable | `0.37.0` | ⚠️ outdated |
 | Alpine edge | `0.23.0` | ⚠️ outdated |
 | openSUSE Tumbleweed | `0.38.0` | ✅ latest |
@@ -91,4 +91,4 @@ Install metadata for timoni lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T19:04:45Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T22:45:03Z._
