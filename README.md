@@ -48,12 +48,12 @@ Total: **36,051** lines of code across **222** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 5 | 2 | 0 | 0 | 7 |
-| last60d | 2026-10-12 | 3 | 10 | 2 | 2 | 0 | 17 |
-| 90d | 2026-09-12 | 4 | 16 | 2 | 4 | 0 | 26 |
-| last180d | 2026-06-14 | 13 | 109 | 4 | 7 | 3 | 191 |
-| 360d | 2025-12-16 | 14 | 112 | 4 | 9 | 3 | 195 |
-| last720d | 2024-12-21 | 18 | 134 | 4 | 20 | 7 | 352 |
+| 30d | 2026-11-12 | 1 | 5 | 2 | 0 | 0 | 7 |
+| last60d | 2026-10-13 | 3 | 10 | 2 | 2 | 0 | 17 |
+| 90d | 2026-09-13 | 4 | 16 | 2 | 4 | 0 | 26 |
+| last180d | 2026-06-15 | 13 | 109 | 4 | 7 | 3 | 191 |
+| 360d | 2025-12-17 | 14 | 112 | 4 | 9 | 3 | 195 |
+| last720d | 2024-12-22 | 18 | 134 | 4 | 20 | 7 | 352 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for timoni lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T12:43:32Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T12:54:08Z._
