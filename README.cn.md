@@ -48,12 +48,12 @@ x install timoni
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 5 | 3 | 0 | 0 | 7 |
-| last60d | 2026-10-14 | 3 | 10 | 3 | 2 | 0 | 17 |
-| 90d | 2026-09-14 | 4 | 16 | 3 | 4 | 0 | 25 |
-| last180d | 2026-06-16 | 13 | 109 | 5 | 7 | 3 | 189 |
-| 360d | 2025-12-18 | 14 | 112 | 5 | 9 | 3 | 195 |
-| last720d | 2024-12-23 | 18 | 134 | 5 | 19 | 6 | 352 |
+| 30d | 2026-11-14 | 1 | 5 | 2 | 0 | 0 | 7 |
+| last60d | 2026-10-15 | 3 | 10 | 3 | 2 | 0 | 17 |
+| 90d | 2026-09-15 | 4 | 16 | 3 | 4 | 0 | 25 |
+| last180d | 2026-06-17 | 13 | 109 | 5 | 7 | 3 | 189 |
+| 360d | 2025-12-19 | 14 | 112 | 5 | 9 | 3 | 195 |
+| last720d | 2024-12-24 | 18 | 134 | 5 | 19 | 6 | 352 |
 
 ## Release 资产
 
@@ -71,6 +71,17 @@ x install timoni
 | [timoni_0.38.0_windows_amd64.zip](https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_windows_amd64.zip) | 22.0 MiB | `native/win/x64` |
 | [timoni_0.38.0_windows_arm64.zip](https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_windows_arm64.zip) | 19.2 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/timoni) 上共有 **20** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**12** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.38.0` | ✅ latest |
+| Nix unstable | `0.38.0` | ✅ latest |
+| Alpine edge | `0.23.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.38.0` | ✅ latest |
+
 ## 改进这些数据
 
 timoni 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `timoni` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -80,4 +91,4 @@ timoni 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T10:42:50Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T11:27:48Z._
