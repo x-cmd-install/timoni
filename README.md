@@ -48,12 +48,12 @@ Total: **36,051** lines of code across **222** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 6 | 2 | 0 | 0 | 8 |
-| last60d | 2026-10-16 | 3 | 11 | 3 | 2 | 0 | 18 |
-| 90d | 2026-09-16 | 4 | 16 | 3 | 3 | 0 | 26 |
-| last180d | 2026-06-18 | 13 | 110 | 5 | 7 | 3 | 190 |
-| 360d | 2025-12-20 | 14 | 113 | 5 | 9 | 3 | 196 |
-| last720d | 2024-12-25 | 18 | 135 | 5 | 19 | 6 | 354 |
+| 30d | 2026-11-16 | 1 | 6 | 2 | 0 | 0 | 8 |
+| last60d | 2026-10-17 | 3 | 11 | 3 | 2 | 0 | 18 |
+| 90d | 2026-09-17 | 4 | 16 | 3 | 3 | 0 | 26 |
+| last180d | 2026-06-19 | 13 | 109 | 5 | 7 | 3 | 190 |
+| 360d | 2025-12-21 | 14 | 113 | 5 | 9 | 3 | 196 |
+| last720d | 2024-12-26 | 18 | 135 | 5 | 19 | 6 | 354 |
 
 ## Release assets
 
@@ -71,17 +71,6 @@ Total: **36,051** lines of code across **222** files in the top 5 languages.
 | [timoni_0.38.0_windows_amd64.zip](https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_windows_amd64.zip) | 22.0 MiB | `native/win/x64` |
 | [timoni_0.38.0_windows_arm64.zip](https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_windows_arm64.zip) | 19.2 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **20** distros on [repology.org](https://repology.org/project/timoni). **7** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.38.0` | ✅ latest |
-| Nix unstable | `0.38.0` | ✅ latest |
-| Alpine edge | `0.23.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.38.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for timoni lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `timoni` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +80,4 @@ Install metadata for timoni lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T17:40:57Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T10:33:56Z._
