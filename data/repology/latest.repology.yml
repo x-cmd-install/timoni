@@ -236,3 +236,27 @@
   status: newest
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: timoni
+  binname: timoni
+  visiblename: timoni
+  version: 0.38.0
+  origversion: 0.38.0-1
+  status: newest
+  summary: Timoni is a package manager for Kubernetes, powered by CUE and inspired by Helm.
+  maintainers:
+    - seniordevops@aur
+  licenses:
+    - Apache 2
+- repo: vaur
+  srcname: timoni-bin
+  binname: timoni-bin
+  visiblename: timoni-bin
+  version: 0.38.0
+  origversion: 0.38.0-1
+  status: newest
+  summary: Timoni is a package manager for Kubernetes, powered by CUE and inspired by Helm.
+  maintainers:
+    - seniordevops@aur
+  licenses:
+    - Apache 2
